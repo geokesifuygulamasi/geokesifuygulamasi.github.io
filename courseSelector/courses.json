@@ -6,6 +6,7 @@
     "kenarRengiID": 4,
     "renkler": [
         {
+            "index": 0,
             "name": "Kırmızı",
             "rgba": [
                 255,
@@ -16,6 +17,7 @@
             "eng_name": "red"
         },
         {
+            "index": 1,
             "name": "Yeşil",
             "rgba": [
                 0,
@@ -26,6 +28,7 @@
             "eng_name": "green"
         },
         {
+            "index": 2,
             "name": "Mavi",
             "rgba": [
                 0,
@@ -36,6 +39,7 @@
             "eng_name": "blue"
         },
         {
+            "index": 3,
             "name": "Sarı",
             "rgba": [
                 255,
@@ -46,6 +50,7 @@
             "eng_name": "yellow"
         },
         {
+            "index": 4,
             "name": "Siyah",
             "rgba": [
                 0,
@@ -56,6 +61,7 @@
             "eng_name": "black"
         },
         {
+            "index": 5,
             "name": "Su Yeşili",
             "rgba": [
                 86,
@@ -66,6 +72,7 @@
             "eng_name": "water_green"
         },
         {
+            "index": 6,
             "name": "Viole",
             "rgba": [
                 127,
@@ -76,6 +83,7 @@
             "eng_name": "violet"
         },
         {
+            "index": 7,
             "name": "Turuncu",
             "rgba": [
                 255,
@@ -86,6 +94,7 @@
             "eng_name": "orange"
         },
         {
+            "index": 8,
             "name": "Pembe",
             "rgba": [
                 255,
@@ -96,6 +105,7 @@
             "eng_name": "pink"
         },
         {
+            "index": 9,
             "name": "Açık Mavi",
             "rgba": [
                 179,
@@ -387,7 +397,6 @@
                 {
                     "v1": 0,
                     "v2": 1,
-                    "şekil": "parallel",
                     "şekilUzaklığı": 20
                 },
                 {
@@ -401,7 +410,6 @@
                 {
                     "v1": 4,
                     "v2": 5,
-                    "şekil": "parallel",
                     "şekilUzaklığı": -20
                 },
                 {
@@ -587,7 +595,6 @@
                 {
                     "v1": 0,
                     "v2": 1,
-                    "şekil": "parallel",
                     "şekilUzaklığı": -20
                 },
                 {
@@ -597,7 +604,6 @@
                 {
                     "v1": 3,
                     "v2": 4,
-                    "şekil": "parallel",
                     "şekilUzaklığı": 20
                 },
                 {
@@ -1019,21 +1025,21 @@
         },
         {
             "ismi": "Üçgenin Kenar Uzunlukları ile Karşı Açıları Arasındaki İlişki",
-            "aciklama": "Bir üçgende kenar uzunlukları ile karşılarındaki açıların ölçüleri arasında doğru orantı vardır. Yani bir kenar diğerinden uzunsa, o kenarın karşısındaki açı da diğer açıdan büyüktür. buna göre şekilde verildiği üzere \n{pink:rect} açısı > {orange:rect} açısı  > {green:rect} açısı şeklindedir buna göre \n{pink:rect} kenarı> {orange:rect} kenarı> {green:rect} kenarıdır\n\n(saat yönüne göre verilmiştir ve kenarlar ile açılar aynı renktedir)",
+            "aciklama": "Bir üçgende kenar uzunlukları ile karşılarındaki açıların ölçüleri arasında ilişki vardır. Bir kenar ne kadar uzunsa, karşısındaki açı da o kadar büyüktür. Şekilde {pink:rect} kenar en uzun, {orange:rect} kenar ondan kısa, {green:rect} kenar ise en kısa kenardır. Buna göre karşılarındaki açılar da aynı sıralamaya sahiptir:\n\n{pink:rect} açı > {orange:rect} açı > {green:rect} açı\n\n{pink:rect} kenar > {orange:rect} kenar > {green:rect} kenar",
             "şekilBoyutu": 20,
             "şekilUzaklığı": -80,
             "açıYarıÇapı": 60,
             "köşeler": [
                 {
-                    "x": -0.6,
+                    "x": -0.7,
                     "y": -0.4
                 },
                 {
-                    "x": 0.6,
+                    "x": 0.7,
                     "y": -0.4
                 },
                 {
-                    "x": 0.1,
+                    "x": 0.3,
                     "y": 0.5
                 }
             ],
@@ -1533,13 +1539,11 @@
                 {
                     "v1": 3,
                     "v2": 4,
-                    "şekil": "parallel",
                     "şekilUzaklığı": 20
                 },
                 {
                     "v1": 1,
                     "v2": 2,
-                    "şekil": "parallel",
                     "şekilUzaklığı": 20
                 }
             ]
@@ -1642,7 +1646,7 @@
                 },
                 {
                     "x": -0.6,
-                    "y": 0.0
+                    "y": 0
                 },
                 {
                     "x": -0.4,
@@ -1654,7 +1658,7 @@
                 },
                 {
                     "x": 0.6,
-                    "y": 0.0
+                    "y": 0
                 },
                 {
                     "x": 0.4,
@@ -1662,11 +1666,11 @@
                 },
                 {
                     "x": 0.8,
-                    "y": 0.0
+                    "y": 0
                 },
                 {
                     "x": -0.8,
-                    "y": 0.0
+                    "y": 0
                 }
             ],
             "kenarlar": [
@@ -1703,19 +1707,16 @@
                 {
                     "v1": 6,
                     "v2": 7,
-                    "şekil": "parallel",
                     "şekilUzaklığı": 40
                 },
                 {
                     "v1": 0,
                     "v2": 3,
-                    "şekil": "parallel",
                     "şekilUzaklığı": -40
                 },
                 {
                     "v1": 2,
                     "v2": 5,
-                    "şekil": "parallel",
                     "şekilUzaklığı": -40
                 }
             ],
@@ -1868,7 +1869,7 @@
                     "y": -0.5
                 },
                 {
-                    "x": 0.0,
+                    "x": 0,
                     "y": -0.5
                 },
                 {
@@ -2129,7 +2130,7 @@
                 },
                 {
                     "x": -0.6,
-                    "y": 0.0
+                    "y": 0
                 },
                 {
                     "x": 0.4,
@@ -2137,7 +2138,7 @@
                 },
                 {
                     "x": 0.6,
-                    "y": 0.0
+                    "y": 0
                 },
                 {
                     "x": 0,
@@ -2229,9 +2230,9 @@
         },
         {
             "ismi": "Üçgende İç ve Dış Açıortaylar: İki iç açıortay arasında kalan açının ölçüsü",
-            "aciklama": "Bir üçgende iki iç açıortayın kesişmesiyle oluşan açının ölçüsü, o açıya komşu olmayan açının yarısının 90 fazlasına eşittir. Şekilde {water_green:rect} ile gösterilen soldaki iç açıortaylar ile {orange:rect} ile gösterilen sağdaki iç açıortayların birleşimiyle oluşan {mavi:rect} ile gösterilen açı, {kırmızı:rect} ile gösterilen içerideki açının yarısının 90° fazlasına eşittir; yani {mavi:rect} = 90° + {kırmızı:rect}/2 olur.",
-            "şekilBoyutu": 20,
-            "şekilUzaklığı": -80,
+            "aciklama": "Bir üçgende iki iç açıortayın kesişmesiyle oluşan açının ölçüsü, o açıya komşu olmayan açının yarısının 90 fazlasına eşittir. Şekilde solda {sarı:rect} ile gösterilen açı ortayı {water_green:rect} ise oluşturduğu iki eş açıları göstermektedir. Sağda {pink:rect} açıortayı {orange:rect} ise oluşturduğu eş açıları göstermektedir. Bu iki açıortayın birleşimiyle oluşan {mavi:rect} ile gösterilen açı, {kırmızı:rect} ile gösterilen içerideki açının yarısının 90° fazlasına eşittir; yani {mavi:rect} = 90° + {kırmızı:rect}/2 olur.",
+            "şekilBoyutu": 15,
+            "şekilUzaklığı": -70,
             "açıYarıÇapı": 60,
             "köşeler": [
                 {
@@ -2239,16 +2240,16 @@
                     "y": 0.7
                 },
                 {
-                    "x": -0.436,
+                    "x": -0.8,
                     "y": -0.5
                 },
                 {
-                    "x": 0.436,
+                    "x": 0.8,
                     "y": -0.5
                 },
                 {
-                    "x": 0,
-                    "y": -0.195
+                    "x": 0.0,
+                    "y": -0.1
                 }
             ],
             "kenarlar": [
@@ -2266,11 +2267,19 @@
                 },
                 {
                     "v1": 1,
-                    "v2": 3
+                    "v2": 3,
+                    "şekil": "empty",
+                    "doğruRenkID": 3,
+                    "doğruŞekil": "rect",
+                    "şekilUzaklığı": -20
                 },
                 {
                     "v1": 2,
-                    "v2": 3
+                    "v2": 3,
+                    "şekil": "empty",
+                    "doğruRenkID": 8,
+                    "doğruŞekil": "rect",
+                    "şekilUzaklığı": 20
                 }
             ],
             "açılar": [
@@ -2404,22 +2413,27 @@
         },
         {
             "ismi": "Üçgende Dış Açıortay Teoremi",
-            "aciklama": "Şekilde {kırmızı:rect} ile gösterilen açılar eşittir ve {yeşil:rect} soldaki üçgenin dış açıortayıdır bu yüzden {pink:rect} / {viole:rect} = ({mavi:rect} + {orange:rect}) / {orange:rect} dir",
-            "şekilBoyutu": 20,
-            "şekilUzaklığı": -80,
-            "açıYarıÇapı": 60,
+            "aciklama": "Şekilde {kırmızı:rect} ile gösterilen açılar ABC üçgeninin {green:rect} ile gösterilen dış açıortayın oluşturduğu eş açılardır. Bu yüzden üçgenin kenarlarının oranı ile {green:rect} ile gösterilen dış açıortayın kenarlara uzaklıkları oranına eşittir yani:\n {pink:rect}     {mavi:rect} + {orange:rect}\n—— = ————\n {viole:rect}          {orange:rect}\neşitliği sağlanır",
+            "şekilBoyutu": 15,
+            "şekilUzaklığı": -60,
+            "açıYarıÇapı": 40,
             "köşeler": [
                 {
                     "x": 0.1,
-                    "y": 0.3
+                    "y": 0.3,
+                    "isim": "A",
+                    "yazıUzaklığı": -20,
+                    "yazıKalınlığı": 50
                 },
                 {
                     "x": -0.9,
-                    "y": -0.2
+                    "y": -0.2,
+                    "isim": "B"
                 },
                 {
                     "x": -0.15,
-                    "y": -0.2
+                    "y": -0.2,
+                    "isim": "C"
                 },
                 {
                     "x": 0.6,
@@ -2699,8 +2713,8 @@
         {
             "ismi": "Üçgende Ağırlık Merkezi",
             "aciklama": "Bir üçgende bir köşeyi karşı kenarın orta noktasına birleştiren doğru parçasına kenarortay denir. Her üçgende üç kenarortay bulunur ve bu kenarortayların tamamı tek bir noktada kesişir. Bu noktaya ağırlık merkezi (G) denir.\n\nŞekilde {water_green:rect} ile gösterilen sol kenar, {orange:rect} ile gösterilen sağ kenar ve {pink:rect} ile gösterilen alt kenar orta noktalarından iki eş parçaya ayrılmıştır.\n\n{blue:rect}, {red:rect} ve {yellow:rect} ile gösterilen doğru parçaları üçgenin kenarortaylarıdır. Bu üç kenarortay G noktasında kesişir.\n\nAğırlık merkezi, her kenarortayı köşeden orta noktaya doğru 2:1 oranında böler. Yani köşeden G noktasına kadar olan parça, G noktasından karşı kenarın orta noktasına kadar olan parçanın iki katıdır.",
-            "şekilBoyutu": 20,
-            "şekilUzaklığı": -80,
+            "şekilBoyutu": 15,
+            "şekilUzaklığı": -40,
             "açıYarıÇapı": 60,
             "kenarTestiAktif": true,
             "açıTestiAktif": false,
@@ -2731,7 +2745,7 @@
                 },
                 {
                     "x": 0,
-                    "y": -0.10
+                    "y": -0.1
                 }
             ],
             "kenarlar": [
@@ -2791,27 +2805,59 @@
                 },
                 {
                     "v1": 0,
+                    "v2": 6,
+                    "şekil": "empty",
+                    "doğruŞekil": "rect",
+                    "doğruRenkID": 2,
+                    "şekilUzaklığı": 80,
+                    "ismi": "2"
+                },
+                {
+                    "v1": 6,
                     "v2": 3,
                     "şekil": "empty",
                     "doğruŞekil": "rect",
                     "doğruRenkID": 2,
-                    "şekilUzaklığı": 80
+                    "şekilUzaklığı": 80,
+                    "ismi": "1"
                 },
                 {
                     "v1": 1,
+                    "v2": 6,
+                    "şekil": "empty",
+                    "doğruŞekil": "rect",
+                    "doğruRenkID": 0,
+                    "ismi": "2",
+                    "yazıUzaklığı": 40,
+                    "yönXYazı": 2,
+                    "yönYYazı": 2
+                },
+                {
+                    "v1": 6,
                     "v2": 4,
                     "şekil": "empty",
                     "doğruŞekil": "rect",
                     "doğruRenkID": 0,
-                    "şekilUzaklığı": 80
+                    "şekilUzaklığı": 80,
+                    "ismi": "1"
                 },
                 {
                     "v1": 2,
+                    "v2": 6,
+                    "şekil": "empty",
+                    "doğruŞekil": "rect",
+                    "doğruRenkID": 3,
+                    "şekilUzaklığı": 80,
+                    "ismi": "2"
+                },
+                {
+                    "v1": 6,
                     "v2": 5,
                     "şekil": "empty",
                     "doğruŞekil": "rect",
                     "doğruRenkID": 3,
-                    "şekilUzaklığı": 80
+                    "şekilUzaklığı": 80,
+                    "ismi": "1"
                 }
             ],
             "açılar": []
@@ -2969,11 +3015,11 @@
                     "y": 0.55
                 },
                 {
-                    "x": 0.0,
+                    "x": 0,
                     "y": -0.45
                 },
                 {
-                    "x": 0.0,
+                    "x": 0,
                     "y": 0.75
                 }
             ],
@@ -3022,8 +3068,8 @@
             ]
         },
         {
-            "ismi": "Üçgende Kenar Orta Dikmelerin Kesişimi ve Çevrel Merkez",
-            "aciklama": "Üçgenin üç kenarının orta noktalarından çizilen ve o kenarlara dik olan doğrulara kenar orta dikme denir.\n\nŞekilde {blue:rect} ile gösterilen üç kenar orta dikme aynı O noktasında kesişir. Bu nokta üçgenin çevrel merkezidir. {red:rect} ile gösterilen OA, OB ve OC yarıçapları eşittir.\n\nÇevrel merkez, üçgenin üç köşesinden geçen çevrel çemberin merkezidir. Dar açılı üçgende çevrel merkez üçgenin içinde, dik açılı üçgende hipotenüsün orta noktasında, geniş açılı üçgende ise üçgenin dışındadır.",
+            "ismi": "Üçgende Kenar Orta Dikmelerin Kesişimi Çevrel Çemberin Merkezidir",
+            "aciklama": "Üçgenin üç kenarının orta noktalarından çizilen ve o kenarlara dik olan doğrulara kenar orta dikme denir.\n\nŞekilde {blue:rect}, {yellow:rect} ve {orange:rect}  ile gösterilen üç kenar orta dikme aynı merkez noktasında kesişir. Bu nokta üçgenin çevrel çemberinin merkezidir. {red:rect} ile gösterilen merkeze doğru olan yarıçaplar eşittir.\n\nDar açılı üçgende çevrel çemberin merkezi üçgenin içinde, dik açılı üçgende hipotenüsün orta noktasında, geniş açılı üçgende ise üçgenin dışındadır.",
             "kenarTestiAktif": true,
             "açıTestiAktif": false,
             "şekilBoyutu": 20,
@@ -3039,11 +3085,11 @@
                     "y": -0.4
                 },
                 {
-                    "x": 0.0,
+                    "x": 0,
                     "y": 0.65
                 },
                 {
-                    "x": 0.0,
+                    "x": 0,
                     "y": -0.4
                 },
                 {
@@ -3055,7 +3101,7 @@
                     "y": 0.125
                 },
                 {
-                    "x": 0.0,
+                    "x": 0,
                     "y": -0.108333
                 }
             ],
@@ -3077,7 +3123,7 @@
                     "v2": 6,
                     "şekil": "empty",
                     "doğruŞekil": "rect",
-                    "doğruRenkID": 2,
+                    "doğruRenkID": 7,
                     "şekilUzaklığı": 20
                 },
                 {
@@ -3085,7 +3131,7 @@
                     "v2": 6,
                     "şekil": "empty",
                     "doğruŞekil": "rect",
-                    "doğruRenkID": 2,
+                    "doğruRenkID": 3,
                     "şekilUzaklığı": 30
                 },
                 {
@@ -3133,7 +3179,7 @@
         },
         {
             "ismi": "Üçgende İç Merkez ve İç Teğet Çember",
-            "aciklama": "Üçgenin üç iç açıortayı aynı noktada kesişir. Bu kesişim noktası üçgenin iç merkezidir.\n\nŞekilde {green:rect} ile gösterilen doğrular üçgenin iç açıortaylarıdır ve I noktasında kesişir. {red:rect} ile gösterilen açılar, A köşesindeki açının iki eş parçasıdır.\n\nİç merkezden üçgenin kenarlarına indirilen dik uzaklıklar eşittir. {blue:rect} ile gösterilen I-T doğrusu bu dik uzaklıklardan biridir ve iç teğet çemberin yarıçapıdır. {yellow:rect} ile gösterilen açı 90°'dir. İç merkez, üç kenara da teğet olan iç teğet çemberin merkezidir.",
+            "aciklama": "Üçgenin üç iç açıortayı aynı noktada kesişir. Bu kesişim noktası üçgenin iç teğet çemberinin merkezidir.\n\nŞekilde {green:rect}, {pink:rect} ve {viole:rect} ile gösterilen doğrular üçgenin iç açıortaylarıdır ve merkez noktasında kesişir. {red:rect} ile gösterilen açılar, sol alt köşesdeki açının iki eş parçasıdır.\n\nİç teğet çemberin merkezinden üçgenin kenarlarına indirilen dik uzaklıklar eşittir. {yellow:rect} ile gösterilen doğrular bu dik uzaklıkları gösterir ve iç teğet çemberin yarıçapıdır.",
             "kenarTestiAktif": true,
             "açıTestiAktif": true,
             "şekilBoyutu": 20,
@@ -3149,16 +3195,24 @@
                     "y": -0.5
                 },
                 {
-                    "x": 0.0,
+                    "x": 0,
                     "y": 0.6
                 },
                 {
-                    "x": 0.0,
+                    "x": 0,
                     "y": -0.1157
                 },
                 {
-                    "x": 0.0,
+                    "x": 0,
                     "y": -0.5
+                },
+                {
+                    "x": -0.32417,
+                    "y": 0.09059
+                },
+                {
+                    "x": 0.32417,
+                    "y": 0.09059
                 }
             ],
             "kenarlar": [
@@ -3191,7 +3245,7 @@
                     "v2": 3,
                     "şekil": "empty",
                     "doğruŞekil": "rect",
-                    "doğruRenkID": 1,
+                    "doğruRenkID": 6,
                     "şekilUzaklığı": 30
                 },
                 {
@@ -3199,7 +3253,7 @@
                     "v2": 3,
                     "şekil": "empty",
                     "doğruŞekil": "rect",
-                    "doğruRenkID": 1,
+                    "doğruRenkID": 8,
                     "şekilUzaklığı": 30
                 },
                 {
@@ -3207,8 +3261,22 @@
                     "v2": 4,
                     "şekil": "empty",
                     "doğruŞekil": "rect",
-                    "doğruRenkID": 2,
+                    "doğruRenkID": 3,
                     "şekilUzaklığı": 25
+                },
+                {
+                    "v1": 3,
+                    "v2": 5,
+                    "şekil": "empty",
+                    "doğruŞekil": "rect",
+                    "doğruRenkID": 3
+                },
+                {
+                    "v1": 3,
+                    "v2": 6,
+                    "şekil": "empty",
+                    "doğruŞekil": "rect",
+                    "doğruRenkID": 3
                 }
             ],
             "açılar": [
@@ -3217,21 +3285,22 @@
                     "edge2": 4,
                     "şekil": "empty",
                     "doğruŞekil": "rect",
-                    "doğruRenkID": 0
+                    "doğruRenkID": 0,
+                    "şekilUzaklığı": -60
                 },
                 {
                     "edge1": 4,
                     "edge2": 3,
                     "şekil": "empty",
                     "doğruŞekil": "rect",
-                    "doğruRenkID": 0
+                    "doğruRenkID": 0,
+                    "şekilUzaklığı": -60
                 },
                 {
                     "edge1": 0,
                     "edge2": 7,
-                    "şekil": "empty",
-                    "doğruŞekil": "rect",
-                    "doğruRenkID": 3
+                    "değer": "90°",
+                    "yazıUzaklığı": 35
                 }
             ],
             "daireler": [
@@ -3245,7 +3314,7 @@
         },
         {
             "ismi": "Üçgende Dış Açıortayların Kesişimi ve Dış Merkezler",
-            "aciklama": "İki dış açıortay ile diğer köşeye ait iç açıortay aynı noktada kesişir. Bu kesişim noktası üçgenin dış merkezlerinden biridir.\n\nŞekilde {green:rect} ile gösterilen doğru C köşesine ait iç açıortaydır. {orange:rect} ile gösterilen doğrular A ve B köşelerine ait dış açıortaylardır. Bu üç doğru üçgenin dışındaki bir noktada kesişir.\n\nHer üçgenin üç farklı dış merkezi ve üç farklı dış teğet çemberi vardır. Her dış merkez, farklı bir dış teğet çemberin merkezidir.",
+            "aciklama": "İki dış açıortay ile üçüncü köşeye ait iç açıortay aynı noktada kesişir. Bu kesişim noktası üçgenin dış merkezlerinden biridir.\n\nŞekilde {green:rect} ile gösterilen doğru yukarıdaki köşeye ait iç açıortaydır. {orange:rect} ile gösterilen doğru tabanın sol köşesinden dış merkeze doğru uzanan dış açıortaydır. {pink:rect} ile gösterilen doğru ise tabanın sağ köşesinden dış merkeze doğru uzanan dış açıortaydır. Bu üç doğru üçgenin dışında, tabanın altında bir noktada kesişir.\n\nBu dış merkez, bir dış teğet çemberinin merkezidir. Dış teğet çemberi tabana ve üçgenin iki eğik kenarının uzantılarına teğettir.\n\nHer üçgenin üç farklı dış merkezi ve üç farklı dış teğet çemberi vardır. Her dış merkez, farklı bir dış teğet çemberin merkezidir.",
             "kenarTestiAktif": true,
             "açıTestiAktif": false,
             "şekilBoyutu": 20,
@@ -3253,20 +3322,32 @@
             "açıYarıÇapı": 50,
             "köşeler": [
                 {
-                    "x": -0.35,
-                    "y": -0.35
+                    "x": -0.308,
+                    "y": -0.018
                 },
                 {
-                    "x": 0.35,
-                    "y": -0.35
+                    "x": 0.308,
+                    "y": -0.018
                 },
                 {
-                    "x": 0.0,
-                    "y": 0.65
+                    "x": 0,
+                    "y": 0.862
                 },
                 {
-                    "x": 0.0,
-                    "y": -0.8433
+                    "x": 0,
+                    "y": -0.452104
+                },
+                {
+                    "x": -0.409757,
+                    "y": -0.308733
+                },
+                {
+                    "x": 0.409757,
+                    "y": -0.308733
+                },
+                {
+                    "x": 0,
+                    "y": -0.018
                 }
             ],
             "kenarlar": [
@@ -3296,22 +3377,38 @@
                     "şekil": "empty",
                     "doğruŞekil": "rect",
                     "doğruRenkID": 7,
-                    "şekilUzaklığı": 30
+                    "şekilUzaklığı": 35
                 },
                 {
                     "v1": 1,
                     "v2": 3,
                     "şekil": "empty",
                     "doğruŞekil": "rect",
-                    "doğruRenkID": 7,
-                    "şekilUzaklığı": 30
+                    "doğruRenkID": 8,
+                    "şekilUzaklığı": -35
+                },
+                {
+                    "v1": 4,
+                    "v2": 0
+                },
+                {
+                    "v1": 1,
+                    "v2": 5
                 }
             ],
-            "açılar": []
+            "açılar": [],
+            "daireler": [
+                {
+                    "v1": 3,
+                    "v2": 6,
+                    "renkID": 2,
+                    "çizgiKalınlığı": 3
+                }
+            ]
         },
         {
             "ismi": "Üçgende Diklik Merkezi",
-            "aciklama": "Bir üçgenin bir köşesinden karşı kenara veya karşı kenarın uzantısına indirilen dikmeye o köşeye ait yükseklik denir.\n\nŞekilde {blue:rect} ile gösterilen üç yükseklik aynı H noktasında kesişir. Bu nokta üçgenin diklik merkezidir. {yellow:rect} ile gösterilen açılar dik açılardır.\n\nBu şekilde üçgen geniş açılıdır ve diklik merkezi H üçgenin dışındadır. Dar açılı üçgende diklik merkezi üçgenin içinde, dik açılı üçgende ise dik açının bulunduğu köşededir.",
+            "aciklama": "Bir üçgenin bir köşesinden karşı kenara veya karşı kenarın uzantısına indirilen dikmeye o köşeye ait yükseklik denir.\n\nŞekilde {blue:rect}, {water_green:rect} ve {pink:rect} ile gösterilen üç yükseklik, üçgenin içinde aynı noktada kesişir. Bu nokta üçgenin diklik merkezidir. {yellow:rect} ile gösterilen açılar dik açılardır.\n\nBu şekilde üçgen dar açılıdır ve diklik merkezi üçgenin içindedir. geniş açılı üçgende diklik merkezi üçgenin dışındad, dik açılı üçgende ise dik açının bulunduğu köşededir.",
             "kenarTestiAktif": true,
             "açıTestiAktif": true,
             "şekilBoyutu": 20,
@@ -3327,11 +3424,11 @@
                     "y": -0.45
                 },
                 {
-                    "x": 0.0,
-                    "y": 0.0
+                    "x": 0,
+                    "y": 0
                 },
                 {
-                    "x": 0.0,
+                    "x": 0,
                     "y": 0.8
                 },
                 {
@@ -3343,7 +3440,7 @@
                     "y": 0.211765
                 },
                 {
-                    "x": 0.0,
+                    "x": 0,
                     "y": -0.45
                 }
             ],
@@ -3366,43 +3463,23 @@
                 },
                 {
                     "v1": 0,
-                    "v2": 4,
-                    "şekil": "empty",
-                    "doğruŞekil": "rect",
-                    "doğruRenkID": 2,
-                    "şekilUzaklığı": 35
+                    "v2": 4
                 },
                 {
                     "v1": 4,
-                    "v2": 3,
-                    "şekil": "empty",
-                    "doğruŞekil": "rect",
-                    "doğruRenkID": 2,
-                    "şekilUzaklığı": 35
+                    "v2": 3
                 },
                 {
                     "v1": 1,
-                    "v2": 5,
-                    "şekil": "empty",
-                    "doğruŞekil": "rect",
-                    "doğruRenkID": 2,
-                    "şekilUzaklığı": 35
+                    "v2": 5
                 },
                 {
                     "v1": 5,
-                    "v2": 3,
-                    "şekil": "empty",
-                    "doğruŞekil": "rect",
-                    "doğruRenkID": 2,
-                    "şekilUzaklığı": 35
+                    "v2": 3
                 },
                 {
                     "v1": 6,
-                    "v2": 3,
-                    "şekil": "empty",
-                    "doğruŞekil": "rect",
-                    "doğruRenkID": 2,
-                    "şekilUzaklığı": 35
+                    "v2": 3
                 },
                 {
                     "v1": 2,
@@ -3411,6 +3488,30 @@
                 {
                     "v1": 2,
                     "v2": 5
+                },
+                {
+                    "v1": 0,
+                    "v2": 5,
+                    "şekil": "empty",
+                    "doğruŞekil": "rect",
+                    "doğruRenkID": 5,
+                    "şekilUzaklığı": 35
+                },
+                {
+                    "v1": 1,
+                    "v2": 4,
+                    "şekil": "empty",
+                    "doğruŞekil": "rect",
+                    "doğruRenkID": 8,
+                    "şekilUzaklığı": 35
+                },
+                {
+                    "v1": 3,
+                    "v2": 6,
+                    "şekil": "empty",
+                    "doğruŞekil": "rect",
+                    "doğruRenkID": 2,
+                    "şekilUzaklığı": 35
                 }
             ],
             "açılar": [
@@ -3419,6 +3520,7 @@
                     "edge2": 9,
                     "şekil": "empty",
                     "doğruŞekil": "rect",
+                    "şekilUzaklığı": -50,
                     "doğruRenkID": 3
                 },
                 {
@@ -3426,6 +3528,7 @@
                     "edge2": 10,
                     "şekil": "empty",
                     "doğruŞekil": "rect",
+                    "şekilUzaklığı": -50,
                     "doğruRenkID": 3
                 },
                 {
@@ -3433,6 +3536,7 @@
                     "edge2": 8,
                     "şekil": "empty",
                     "doğruŞekil": "rect",
+                    "şekilUzaklığı": -50,
                     "doğruRenkID": 3
                 }
             ]
