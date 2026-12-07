@@ -642,7 +642,7 @@
         },
         {
             "ismi": "Üçgenin İç Açıları",
-            "aciklama": "Bir üçgenin iç açılarının ölçüleri toplamı her zaman 180°'dir. Şekilde {mavi:rect}, {sarı:rect} ve {kırmızı:rect} iç açıları olup {mavi:rect} + {sarı:rect} + {kırmızı:rect} = 180° olur. (Saat yönüne göre sıralanmıştır)",
+            "aciklama": "Bir üçgenin iç açılarının ölçüleri toplamı her zaman 180°'dir. Şekilde {mavi:rect}, {sarı:rect} ve {kırmızı:rect} iç açıları olup {mavi:rect} + {sarı:rect} + {kırmızı:rect} = 180° olur.",
             "şekilBoyutu": 20,
             "şekilUzaklığı": -80,
             "açıYarıÇapı": 60,
@@ -1477,7 +1477,7 @@
         },
         {
             "ismi": "Temel Orantı Teoremi",
-            "aciklama": "Bir üçgenin herhangi bir kenarına paralel olan bir doğru, diğer iki kenarı kesiyorsa bu kenarları doğru orantılı parçalara ayırır.\n\nŞekilde verildiği üzere bir doğru parçası üçgeni alttaki kenara paralel olacak şekilde ayırmıştır. bu durumda soldaki kenar {orange:rect} ve {viole:rect} şeklinde iki parçaya ayrılmış. sağdaki kenarsa {green:rect} ve {pink:rect} olucak şekilde iki parçaya ayrılmıştır.\nBu durumda:\n {orange:rect}         {green:rect}\n——  =  ——    eşitliği sağlanır\n {viole:rect}         {pink:rect}",
+            "aciklama": "Bir üçgenin herhangi bir kenarına paralel olan bir doğru, diğer iki kenarı kesiyorsa bu kenarları doğru orantılı parçalara ayırır.\n\nŞekilde verildiği üzere bir doğru parçası üçgeni tabana paralel olacak şekilde ayırmıştır. bu durumda soldaki kenar {orange:rect} ve {viole:rect} şeklinde iki parçaya ayrılmış. sağdaki kenarsa {green:rect} ve {pink:rect} olucak şekilde iki parçaya ayrılmıştır.\nBu durumda:\n {orange:rect}         {green:rect}\n——  =  ——    eşitliği sağlanır\n {viole:rect}         {pink:rect}",
             "şekilBoyutu": 20,
             "şekilUzaklığı": -80,
             "açıYarıÇapı": 60,
@@ -1789,7 +1789,7 @@
         },
         {
             "ismi": "Üçgenin Yardımcı Elemanları: Açıortay",
-            "aciklama": "Bir üçgenin bir iç açısını iki eş parçaya bölen ışına o açının açıortayı denir. Şekilde {viole:rect} ile gösterilen kenar açı ortay {kırmızı:rect} ile gösterilen ise eş böldüğü açıdır",
+            "aciklama": "Bir üçgenin bir iç açısını iki eş parçaya bölen ışına o açının açıortayı denir. Şekilde {viole:rect} ile gösterilen doğru parçası açı ortay {kırmızı:rect} ile gösterilen ise eş böldüğü açılardır",
             "şekilBoyutu": 20,
             "şekilUzaklığı": -80,
             "açıYarıÇapı": 60,
@@ -1852,7 +1852,7 @@
         },
         {
             "ismi": "Üçgenin Yardımcı Elemanları: Kenarortay",
-            "aciklama": "Bir üçgenin bir köşesini karşı kenarın orta noktasına birleştiren doğru parçasına kenarortay denir. Bir üçgende üç kenarortay tek bir noktada kesişir; bu noktaya ağırlık merkezi denir. Ağırlık merkezi her bir kenarortayı köşeden 2, karşı kenardan 1 oranında böler; yani köşeye yakın parça 2 birim, karşı kenara yakın parça 1 birimdir. Şekilde {mavi:rect} ile gösterilen doğru parçası sol kenarın, {kırmızı:rect} ile gösterilen sağ kenarın, {yellow:rect} ile gösterilen aşağıdaki kenarın kenarortayıdır. sol tarafta eşit ayrılan kenarlar {water_green:rect},  sağ tarafta eşit ayrılan kenarlar {orange:rect}, alt tarafta eşit ayrılan kenarlar {pink:rect} ile gösterilmiştir \n",
+            "aciklama": "Bir üçgenin bir köşesini karşı kenarın orta noktasına birleştiren doğru parçasına kenarortay denir. Bir üçgende üç kenarortay tek bir noktada kesişir; bu noktaya ağırlık merkezi denir. Ağırlık merkezi her bir kenarortayı köşeden 2, karşı kenardan 1 oranında böler; yani köşeye yakın parça 2 birim, karşı kenara yakın parça 1 birimdir. Şekilde {mavi:rect} ile gösterilen doğru parçası sol kenarın, {kırmızı:rect} ile gösterilen sağ kenarın, {yellow:rect} ile gösterilen tabanın kenarortayıdır. sol tarafta eşit ayrılan kenarlar {water_green:rect},  sağ tarafta eşit ayrılan kenarlar {orange:rect}, alt tarafta eşit ayrılan kenarlar {pink:rect} ile gösterilmiştir \n",
             "açıTestiAktif": false,
             "şekilBoyutu": 20,
             "köşeler": [
@@ -1950,7 +1950,7 @@
         },
         {
             "ismi": "Üçgenin Yardımcı Elemanları: Yükseklik",
-            "aciklama": "Bir üçgenin bir köşesinden karşı kenara (veya uzantısına) çizilen ve bu kenara dik olan doğru parçasına o üçgenin yüksekliği denir. Şekilde {mavi:rect} ile gösterilen kenar yükseklik {orange:rect} gösterilen kenar ise tabandır buna göre yükseklik.\n = {orange:rect} * {mavi:rect} / 2 ",
+            "aciklama": "Bir üçgenin bir köşesinden karşı kenara (veya uzantısına) çizilen ve bu kenara dik olan doğru parçasına o üçgenin yüksekliği denir. Şekilde {mavi:rect} ile gösterilen doğru parçası üçgening yüksekliği {orange:rect} gösterilen kenar ise tabandır\nbuna göre alan. = ({orange:rect} * {mavi:rect}) / 2 ",
             "açıTestiAktif": false,
             "şekilBoyutu": 20,
             "köşeler": [
@@ -2014,7 +2014,7 @@
         },
         {
             "ismi": "Açıortay üzerindeki açının kollarına inen dikmelerin uzunlukları eşittir",
-            "aciklama": "Bir açının açıortayı üzerinde alınan herhangi bir noktanın, açının kollarına olan dik uzaklıkları eşittir. Şekilde {yellow:rect} ile gösterilen açılar eşit olacak şekilde açıortay çizilmiştir. Açıortay üzerindeki noktadan kollara inen dikmeler {mavi:rect} ile gösterilmiş ve bu dikmeler birbirine eşittir.",
+            "aciklama": "Bir açının açıortayı üzerinde alınan herhangi bir noktanın, açının kollarına olan dik uzaklıkları eşittir. Şekilde {yellow:rect} ile gösterilen açılar eşit olacak şekilde açıortay çizilmiştir. Açıortay üzerindeki noktadan açının kollarına inen dikmeler {mavi:rect} ile gösterilmiş ve bu dikmeler birbirine eşittir.",
             "şekilBoyutu": 20,
             "şekilUzaklığı": -80,
             "açıYarıÇapı": 60,
@@ -2113,7 +2113,7 @@
         },
         {
             "ismi": "Üçgende İç ve Dış Açıortaylar: İki Dış Açıortay Arasında Kalan Açının Ölçüsü",
-            "aciklama": "Bir üçgende iki köşeye ait dış açıortayların kesişmesiyle oluşan açının ölçüsü, üçüncü köşedeki iç açının yarısının 90° eksiğine eşittir. Şekilde {water_green:rect} ile gösterilen soldaki dış açıları ile {orange:rect} ile gösterilen sağdaki dış açıları oluşturan dış açıortayların {sarı:rect} ve {light_blue:rect} kesim noktalarının oluşturduğu {mavi:rect} dir ve {kırmızı:rect} ile gösterilen içerideki açının yarısının 90° eksiğine eşittir; yani {mavi:rect} = 90° - {kırmızı:rect}/2 olur.",
+            "aciklama": "Bir üçgende iki köşeye ait dış açıortayların kesişmesiyle oluşan açının ölçüsü, üçüncü köşedeki iç açının yarısının 90° eksiğine eşittir. Şekilde {water_green:rect} ile gösterilen soldaki dış açıları ile {orange:rect} ile gösterilen sağdaki dış açıları oluşturan dış açıortayların({sarı:rect} ve {light_blue:rect}) kesim noktalarının oluşturduğu {mavi:rect} dir ve {kırmızı:rect} ile gösterilen içerideki açının yarısının 90° eksiğine eşittir; yani {mavi:rect} = 90° - {kırmızı:rect}/2 olur.",
             "şekilBoyutu": 20,
             "şekilUzaklığı": -80,
             "açıYarıÇapı": 60,
@@ -2329,7 +2329,7 @@
         },
         {
             "ismi": "İç açıortay teoremi",
-            "aciklama": " Üçgenin bir köşesinde karşı kenara çizilen iç açıortayın iki yanındaki kenarların uzunluk oranı, açıortayın karşı kenarda böldüğü parçaların uzunluk oranına eşittir. Şekilde {kırmızı:rect} eş açıları, {yeşil:rect} açıortayı, {mavi:rect} sol kenarı, {pink:rect} sağ kenarı, {yellow:rect} açı ortayın böldüğü kenarın soldaki kısmı, {viole:rect} açı ortayın böldüğü kenarın sağdaki kısmı gösterir. buna göre:\n  {blue:rect}        {yellow:rect}\n——  =  ——\n  {pink:rect}        {viole:rect}",
+            "aciklama": " Üçgenin bir köşesinde karşı kenara çizilen iç açıortayın iki yanındaki kenarların uzunluk oranı, açıortayın karşı kenarda böldüğü parçaların uzunluk oranına eşittir. Şekilde {kırmızı:rect} eş açıları, {yeşil:rect} açıortay doğru parçasını, {mavi:rect} sol kenarı, {pink:rect} sağ kenarı, {yellow:rect} açı ortayın böldüğü kenarın soldaki kısmı, {viole:rect} açı ortayın böldüğü kenarın sağdaki kısmı gösterir. buna göre:\n  {blue:rect}        {yellow:rect}\n——  =  ——\n  {pink:rect}        {viole:rect}",
             "şekilBoyutu": 20,
             "şekilUzaklığı": -80,
             "açıYarıÇapı": 60,
@@ -2413,7 +2413,7 @@
         },
         {
             "ismi": "Üçgende Dış Açıortay Teoremi",
-            "aciklama": "Şekilde {kırmızı:rect} ile gösterilen açılar ABC üçgeninin {green:rect} ile gösterilen dış açıortayın oluşturduğu eş açılardır. Bu yüzden üçgenin kenarlarının oranı ile {green:rect} ile gösterilen dış açıortayın kenarlara uzaklıkları oranına eşittir yani:\n {pink:rect}     {mavi:rect} + {orange:rect}\n—— = ————\n {viole:rect}          {orange:rect}\neşitliği sağlanır",
+            "aciklama": "Şekilde {kırmızı:rect} ile gösterilen açılar ABC üçgeninin {green:rect} ile gösterilen dış açıortayın oluşturduğu eş açılardır. Bu yüzden üçgenin kenarlarının({pink:rect}, {viole:rect}) oranı ile {green:rect} ile gösterilen dış açıortayın kenarlara uzaklıkları({orange:rect}, {orange:rect} + {blue:rect}) oranına eşittir yani:\n {pink:rect}     {mavi:rect} + {orange:rect}\n—— = ————\n {viole:rect}          {orange:rect}\neşitliği sağlanır",
             "şekilBoyutu": 15,
             "şekilUzaklığı": -60,
             "açıYarıÇapı": 40,
@@ -2619,7 +2619,6 @@
                 {
                     "edge1": 0,
                     "edge2": 1,
-                    "renkID": 0,
                     "değer": "90°",
                     "yazıUzaklığı": -10
                 }
@@ -2712,7 +2711,7 @@
         },
         {
             "ismi": "Üçgende Ağırlık Merkezi",
-            "aciklama": "Bir üçgende bir köşeyi karşı kenarın orta noktasına birleştiren doğru parçasına kenarortay denir. Her üçgende üç kenarortay bulunur ve bu kenarortayların tamamı tek bir noktada kesişir. Bu noktaya ağırlık merkezi (G) denir.\n\nŞekilde {water_green:rect} ile gösterilen sol kenar, {orange:rect} ile gösterilen sağ kenar ve {pink:rect} ile gösterilen alt kenar orta noktalarından iki eş parçaya ayrılmıştır.\n\n{blue:rect}, {red:rect} ve {yellow:rect} ile gösterilen doğru parçaları üçgenin kenarortaylarıdır. Bu üç kenarortay G noktasında kesişir.\n\nAğırlık merkezi, her kenarortayı köşeden orta noktaya doğru 2:1 oranında böler. Yani köşeden G noktasına kadar olan parça, G noktasından karşı kenarın orta noktasına kadar olan parçanın iki katıdır.",
+            "aciklama": "Bir üçgende bir köşeyi karşı kenarın orta noktasına birleştiren doğru parçasına kenarortay denir. Her üçgende üç kenarortay bulunur ve bu kenarortayların tamamı tek bir noktada kesişir. Bu noktaya ağırlık merkezi (G) denir.\n\nŞekilde {water_green:rect} ile gösterilen sol kenar, {orange:rect} ile gösterilen sağ kenar ve {pink:rect} ile gösterilen taban orta noktalarından iki eş parçaya ayrılmıştır.\n\n{blue:rect}, {red:rect} ve {yellow:rect} ile gösterilen doğru parçaları üçgenin kenarortaylarıdır. Bu üç kenarortay G noktasında kesişir.\n\nAğırlık merkezi, her kenarortayı köşeden orta noktaya doğru 2:1 oranında böler. Yani köşeden G noktasına kadar olan parça, G noktasından karşı kenarın orta noktasına kadar olan parçanın iki katıdır.",
             "şekilBoyutu": 15,
             "şekilUzaklığı": -40,
             "açıYarıÇapı": 60,
@@ -3004,11 +3003,13 @@
             "köşeler": [
                 {
                     "x": -0.75,
-                    "y": -0.45
+                    "y": -0.45,
+                    "isim": "A"
                 },
                 {
                     "x": 0.75,
-                    "y": -0.45
+                    "y": -0.45,
+                    "isim": "B"
                 },
                 {
                     "x": 0.15,
@@ -3016,7 +3017,8 @@
                 },
                 {
                     "x": 0,
-                    "y": -0.45
+                    "y": -0.45,
+                    "isim": "M"
                 },
                 {
                     "x": 0,
@@ -3063,7 +3065,8 @@
                     "edge2": 4,
                     "şekil": "empty",
                     "doğruŞekil": "rect",
-                    "doğruRenkID": 3
+                    "doğruRenkID": 3,
+                    "şekilUzaklığı": -70
                 }
             ]
         },
@@ -3177,7 +3180,7 @@
                 }
             ]
         },
-        {
+{
             "ismi": "Üçgende İç Merkez ve İç Teğet Çember",
             "aciklama": "Üçgenin üç iç açıortayı aynı noktada kesişir. Bu kesişim noktası üçgenin iç teğet çemberinin merkezidir.\n\nŞekilde {green:rect}, {pink:rect} ve {viole:rect} ile gösterilen doğrular üçgenin iç açıortaylarıdır ve merkez noktasında kesişir. {red:rect} ile gösterilen açılar, sol alt köşesdeki açının iki eş parçasıdır.\n\nİç teğet çemberin merkezinden üçgenin kenarlarına indirilen dik uzaklıklar eşittir. {yellow:rect} ile gösterilen doğrular bu dik uzaklıkları gösterir ve iç teğet çemberin yarıçapıdır.",
             "kenarTestiAktif": true,
@@ -3314,7 +3317,7 @@
         },
         {
             "ismi": "Üçgende Dış Açıortayların Kesişimi ve Dış Merkezler",
-            "aciklama": "İki dış açıortay ile üçüncü köşeye ait iç açıortay aynı noktada kesişir. Bu kesişim noktası üçgenin dış merkezlerinden biridir.\n\nŞekilde {green:rect} ile gösterilen doğru yukarıdaki köşeye ait iç açıortaydır. {orange:rect} ile gösterilen doğru tabanın sol köşesinden dış merkeze doğru uzanan dış açıortaydır. {pink:rect} ile gösterilen doğru ise tabanın sağ köşesinden dış merkeze doğru uzanan dış açıortaydır. Bu üç doğru üçgenin dışında, tabanın altında bir noktada kesişir.\n\nBu dış merkez, bir dış teğet çemberinin merkezidir. Dış teğet çemberi tabana ve üçgenin iki eğik kenarının uzantılarına teğettir.\n\nHer üçgenin üç farklı dış merkezi ve üç farklı dış teğet çemberi vardır. Her dış merkez, farklı bir dış teğet çemberin merkezidir.",
+            "aciklama": "İki dış açıortay ile üçüncü köşeye ait iç açıortay aynı noktada kesişir. Bu kesişim noktası üçgenin dış teğet çemberlerinin merkezlerinden biridir.\n\nŞekilde {green:rect} ile gösterilen doğru yukarıdaki köşeye ait iç açıortaydır. {orange:rect} ve {pink:rect} ile gösterilen doğru parçaları dış açı ortaylardır. Dış açıortaylarının kesim noktasından diğer köşeye ait iç açıortay geçmek zorundadır.\n\nBu dış merkez, bir dış teğet çemberinin merkezidir. Dış teğet çemberi tabana ve üçgenin iki eğik kenarının uzantılarına teğettir.\n\nHer üçgenin üç farklı dış merkezi ve üç farklı dış teğet çemberi vardır. Her dış merkez, farklı bir dış teğet çemberin merkezidir.",
             "kenarTestiAktif": true,
             "açıTestiAktif": false,
             "şekilBoyutu": 20,
@@ -3408,7 +3411,7 @@
         },
         {
             "ismi": "Üçgende Diklik Merkezi",
-            "aciklama": "Bir üçgenin bir köşesinden karşı kenara veya karşı kenarın uzantısına indirilen dikmeye o köşeye ait yükseklik denir.\n\nŞekilde {blue:rect}, {water_green:rect} ve {pink:rect} ile gösterilen üç yükseklik, üçgenin içinde aynı noktada kesişir. Bu nokta üçgenin diklik merkezidir. {yellow:rect} ile gösterilen açılar dik açılardır.\n\nBu şekilde üçgen dar açılıdır ve diklik merkezi üçgenin içindedir. geniş açılı üçgende diklik merkezi üçgenin dışındad, dik açılı üçgende ise dik açının bulunduğu köşededir.",
+            "aciklama": "Bir üçgenin bir köşesinden karşı kenara veya karşı kenarın uzantısına indirilen dikmeye o köşeye ait yükseklik denir.\n\nŞekilde {blue:rect}, {water_green:rect} ve {pink:rect} ile gösterilen üç yükseklik, üçgenin içinde aynı noktada kesişir. Bu nokta üçgenin diklik merkezidir. {yellow:rect} ile gösterilen açılar dik açılardır.\n\nBu şekilde üçgen dar açılıdır ve diklik merkezi üçgenin içindedir. geniş açılı üçgende diklik merkezi üçgenin dışındadır, dik açılı üçgende ise dik açının bulunduğu köşededir.",
             "kenarTestiAktif": true,
             "açıTestiAktif": true,
             "şekilBoyutu": 20,
